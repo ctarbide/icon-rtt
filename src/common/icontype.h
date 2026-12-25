@@ -4,16 +4,9 @@
 
 int str_typ = 0;
 int int_typ = 1;
-int rec_typ = 2;
-int proc_typ = 3;
-int coexp_typ = 4;
 int stv_typ = 5;
-int ttv_typ = 6;
-int null_typ = 7;
 int cset_typ = 8;
 int real_typ = 9;
-int list_typ = 10;
-int tbl_typ = 11;
 
 int num_typs = 20;
 struct icon_type icontypes[20] = {
@@ -37,12 +30,6 @@ struct icon_type icontypes[20] = {
   {"kywdevent", 0, DrfCnst, TRetDescP, "siRpC..ncrLTfS......", 0, 0, "kywdevent", "Kywdevent"},
   {"kywdwin", 0, DrfCnst, TRetDescP, ".......n....f.......", 0, 0, "kywdwin", "Kywdwin"},
   {"kywdstr", 0, DrfCnst, TRetDescP, "s...................", 0, 0, "kywdstr", "Kywdstr"}};
-
-int str_var = 0;
-int trpd_tbl = 1;
-int lst_elem = 2;
-int tbl_dflt = 5;
-int tbl_val = 4;
 
 int num_cmpnts = 7;
 struct typ_compnt typecompnt[7] = {

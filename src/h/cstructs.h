@@ -291,24 +291,12 @@ extern struct icon_type icontypes[]; /* table of icon types */
  */
 extern int str_typ;                  /* index of string type */
 extern int int_typ;                  /* index of integer type */
-extern int rec_typ;                  /* index of record type */
-extern int proc_typ;                 /* index of procedure type */
-extern int coexp_typ;                /* index of co-expression type */
 extern int stv_typ;                  /* index of sub-string trapped var type */
-extern int ttv_typ;                  /* index of table-elem trapped var type */
-extern int null_typ;                 /* index of null type */
 extern int cset_typ;                 /* index of cset type */
 extern int real_typ;                 /* index of real type */
-extern int list_typ;                 /* index of list type */
-extern int tbl_typ;                  /* index of table type */
 
 extern int num_cmpnts;                 /* number of aggregate components */
 extern struct typ_compnt typecompnt[]; /* table of aggregate components */
-extern int str_var;                    /* index of trapped string variable */
-extern int trpd_tbl;                   /* index of trapped table */
-extern int lst_elem;                   /* index of list element */
-extern int tbl_val;                    /* index of table element value */
-extern int tbl_dflt;                   /* index of table default */
 
 /*
  * minimum number of unsigned ints needed to hold the bits of a cset - only
