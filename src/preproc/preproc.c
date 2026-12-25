@@ -462,7 +462,7 @@ struct token *t;
 		  continue;
 	       do {
 		  char buf[30], *s = buf;
-		  snprintf(buf, sizeof(buf), "_g%ld", symids[i]);
+		  snprintf(buf, sizeof(buf), "_g%d", symids[i]);
 		  while (*s != '\0') {
 		     AppChar(sbuf, *s);
 		     s++;
