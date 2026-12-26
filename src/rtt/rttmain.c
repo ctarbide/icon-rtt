@@ -25,19 +25,6 @@ static char *options =
    "[-E] [-C] [-P] [-Dname[=[text]]] [-Uname] [-Ipath] [-dfile]\n    \
 [-rpath] [-tname] [-x] [files]";
 
-#if 0
-/*
- * The relative path to grttin.h and rt.h depends on whether they are
- *  interpreted as relative to where rtt.exe is or where rtt.exe is
- *  invoked.
- */
-static char *grttin_path = "../h/grttin.h";
-#endif
-
-#if 0
-static char *rt_path = "../h/rt.h";
-#endif
-
 /*
  *  Note: rtt presently does not process system include files. If this
  *   is needed, it may be necessary to add other options that set
@@ -181,18 +168,6 @@ char **argv;
       compiler_def = "#define COMPILER 0\n";
    else
       compiler_def = "#define COMPILER 1\n";
-
-#if 0
-   in_header = alloc(strlen(refpath) + strlen(grttin_path) + 1);
-   strcpy(in_header, refpath);
-   strcat(in_header, grttin_path);
-#endif
-
-#if 0
-   inclname = alloc(strlen(refpath) + strlen(rt_path) + 1);
-   strcpy(inclname, refpath);
-   strcat(inclname, rt_path);
-#endif
 
    opt_lst[nopts] = '\0';
 
